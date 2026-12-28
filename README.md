@@ -1,6 +1,6 @@
 # Reinforcement Learning – Seasons of Code 2026
 
-My work for the Reinforcement Learning track of Seasons of Code 2026, run by the Web and Coding Club (WnCC), IIT Bombay. Each folder holds my solved notebooks for one week, building from Python basics up to model-free RL. The [Space Invaders project](SpaceInvaders-DQN) trains a DQN agent on Atari Space Invaders, reaching a mean score of 261 per game against 142 for random play.
+My work for the Reinforcement Learning track of Seasons of Code 2026, run by the Web and Coding Club (WnCC), IIT Bombay. Each folder holds my solved notebooks for one week, building from Python basics up to model-free RL. The [Space Invaders project](SpaceInvaders-DQN) trains a DQN agent on Atari Space Invaders, reaching a mean score of 684 per game against 152 for random play.
 
 | Week | Topics |
 |---|---|
