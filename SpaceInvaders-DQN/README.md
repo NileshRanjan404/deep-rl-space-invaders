@@ -13,7 +13,7 @@ Can an AI learn to play Space Invaders just by watching the screen? This agent s
 | Random play, 300 games | 152 ± 7 |
 | Trained agent, 100 games | **684 ± 21** |
 
-The agent scores about 4.5 times as much as random play. These are full games played after training, with the real game score (± is the standard error).
+The agent scores about 4.5 times as much as random play. These are full games played after training, with the real game score (± is the standard error). The table comes from `evaluate.py`. The shorter 30-game test saved in the notebook gave 623 ± 39, against 171 ± 14 for random play.
 
 ![Score per game during training](reward_curve.png)
 
